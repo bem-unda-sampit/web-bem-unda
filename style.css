@@ -1574,3 +1574,31 @@ h2 {
     transform: none;
   }
 }
+
+/* ---------- Multi-Logo (BEM UNDA, Kabinet KITA, Diktisaintek) ---------- */
+.brand-logos {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.logo-chip {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-chip--wide {
+  height: 36px;
+  background: #ffffff;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
