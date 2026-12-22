@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BEM UNDA — Kabinet KITA | Universitas Darwan Ali Sampit</title>
-  <meta name="description" content="Website resmi Badan Eksekutif Mahasiswa (BEM) Universitas Darwan Ali, Kabinet KITA, Sampit, Kalimantan Tengah. Informasi program kerja, laporan keuangan, dan laporan kegiatan.">
+  <meta name="description" content="Website resmi Badan Eksekutif Mahasiswa (BEM) Universitas Darwan Ali, Kabinet KITA, Sampit, Kalimantan Tengah. Informasi program kerja, sambutan kabinet, kalender kegiatan, sorotan, laporan keuangan, dokumentasi, dan layanan mahasiswa.">
   <link rel="icon" href="assets/logo_bem_unda.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="home">
@@ -23,7 +23,7 @@
             <img src="assets/logo.png" alt="Logo Kabinet KITA" class="brand-logo" width="42" height="42">
           </span>
           <span class="brand-text">
-            <span class="brand-name">BEM <span class="highlight-red">UNDA</span></span>
+            <span class="brand-name">BEM <span class="highlight-accent">UNDA</span></span>
             <span class="brand-sub">Kabinet KITA</span>
           </span>
         </a>
@@ -41,6 +41,8 @@
 
       <nav class="nav-menu" id="nav-menu" aria-label="Navigasi utama">
         <a href="index.html" class="nav-link active" aria-current="page">Beranda</a>
+        <a href="profil-kabinet.html" class="nav-link">Profil Kabinet</a>
+        <a href="sejarah-bem.html" class="nav-link">Sejarah BEM</a>
         <a href="keuangan.html" class="nav-link">Keuangan</a>
         <a href="kegiatan.html" class="nav-link">Kegiatan</a>
         <a href="info.html" class="nav-link">Info Terbaru</a>
@@ -50,51 +52,62 @@
   </header>
 
   <main id="konten-utama">
-    <!-- HERO -->
+    <!-- 1. HERO -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="section-bars" aria-hidden="true">
-            <span></span><span></span><span></span><span></span><span></span><span></span>
-          </div>
+      <img
+        src="assets/foto/hero.jpg"
+        alt=""
+        class="hero-bg-img"
+        aria-hidden="true"
+        loading="eager"
+        onerror="this.remove()"
+      >
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
 
+      <div class="container hero-grid">
+        <div class="hero-copy">
           <div class="hero-kicker">
             <span class="badge-pill">
               <span class="badge-dot" aria-hidden="true"></span>
-              Universitas Darwan Ali · Sampit
+              Website Resmi BEM Universitas Darwan Ali
             </span>
           </div>
 
           <h1 class="hero-title">
-            BEM <span class="highlight-red">UNDA</span><br>
-            KABINET KITA
+            BADAN EKSEKUTIF<br>
+            MAHASISWA <span class="highlight-accent">UNDA</span>
           </h1>
-          <p class="eyebrow" style="margin: 10px 0 4px;">
-            Kolaboratif &bull; Inovatif &bull; Transparan &bull; Akuntabel
+          <p class="hero-cabinet-line">
+            Kabinet KITA &bull; Kolaboratif &bull; Inovatif &bull; Transparan &bull; Akuntabel
           </p>
           <div class="hero-script">
-            <span class="script-accent">Untuk UNDA, dari KITA semua!</span>
+            <span class="script-accent">"Untuk UNDA, dari KITA semua!"</span>
           </div>
 
           <p class="hero-tagline" id="hero-tagline">Memuat tagline...</p>
 
           <div class="hero-actions">
             <a href="keuangan.html" class="btn btn-primary">Lihat Laporan Keuangan</a>
-            <a href="kegiatan.html" class="btn btn-outline">Telusuri Kegiatan</a>
+            <a href="#kalender" class="btn btn-outline">Kalender Kegiatan</a>
           </div>
 
           <p class="hero-meta">
-            Data terakhir diperbarui: <strong id="hero-diperbarui">-</strong>
+            Data terakhir diperbarui: <strong id="hero-diperbarui">-</strong> &middot; Sampit, Kalimantan Tengah
           </p>
         </div>
 
-        <aside class="hero-card reveal" aria-label="Ringkasan cepat Kabinet KITA">
-          <div class="hero-card-top">
-            <img src="assets/logo_bem_unda.png" alt="Logo BEM UNDA" class="hero-card-logo" width="64" height="64">
-            <div>
-              <div class="hero-card-title">UNDA <span class="highlight-red">TERBUKA</span></div>
-              <p class="hero-card-sub">Portal informasi &amp; transparansi BEM Universitas Darwan Ali</p>
-            </div>
+        <aside class="hero-card reveal" aria-label="Ringkasan cepat portal UNDA Terbuka">
+          <div class="hero-card-emblems">
+            <img src="assets/logo_bem_unda.png" alt="Logo BEM UNDA" class="hero-card-logo" width="66" height="66">
+            <img src="assets/logo.png" alt="Logo Kabinet KITA" class="hero-card-logo hero-card-logo--cab" width="54" height="54">
+            <span class="hero-card-period">2026 / 2027</span>
+          </div>
+          <div class="hero-card-heading">
+            <div class="hero-card-title">UNDA <span class="highlight-accent">TERBUKA</span></div>
+            <p class="hero-card-sub">Portal informasi, agenda, dan transparansi BEM Universitas Darwan Ali</p>
           </div>
 
           <div class="hero-stats">
@@ -119,7 +132,149 @@
       </div>
     </section>
 
-    <!-- TENTANG KABINET KITA -->
+    <!-- 2. RUNNING MARQUEE DIVISI -->
+    <section class="marquee-band" aria-label="Divisi dan Ekosistem BEM UNDA">
+      <div class="marquee-viewport">
+        <div class="marquee-track" id="divisi-marquee">
+          <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span>BEM INTI</span>
+          <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span>DIVISI HUMAS</span>
+          <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span>DIVISI KINPRES</span>
+          <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span>KOORDINATOR UKM</span>
+          <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span>DIVISI PAKSIMA</span>
+          <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span>DIVISI MEDKRAF</span>
+          <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span>DIVISI SARPRAS</span>
+          <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span>UNDA TERBUKA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STATISTIK UTAMA -->
+    <section class="metrics-strip" aria-label="Statistik utama BEM UNDA">
+      <div class="container metrics-grid reveal">
+        <div class="metric-item">
+          <strong class="metric-num" id="metric-mahasiswa">-</strong>
+          <span class="metric-label">Mahasiswa Terdata</span>
+        </div>
+        <div class="metric-item">
+          <strong class="metric-num" id="metric-kelas">-</strong>
+          <span class="metric-label">Kelas Tercatat</span>
+        </div>
+        <div class="metric-item">
+          <strong class="metric-num">7</strong>
+          <span class="metric-label">Divisi Aktif</span>
+        </div>
+        <div class="metric-item">
+          <strong class="metric-num" id="metric-agenda">-</strong>
+          <span class="metric-label">Total Agenda Tercatat</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SAMBUTAN & PESAN KABINET -->
+    <section class="section" id="sambutan">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="eyebrow">Speech &middot; 2026/2027</span>
+            <h2 class="section-title">SAMBUTAN <span class="highlight-accent">KABINET</span></h2>
+            <p class="section-desc">
+              Pesan utama dan komitmen kerja Kabinet KITA. Klik tombol panah atau nomor halaman untuk membalik lembar pesan.
+            </p>
+          </div>
+
+          <div class="speech-controls" aria-label="Navigasi halaman sambutan">
+            <button type="button" class="speech-nav-btn" id="speech-prev" aria-label="Halaman sambutan sebelumnya">&#8249;</button>
+            <span class="speech-counter" id="speech-counter">1 / 3</span>
+            <button type="button" class="speech-nav-btn" id="speech-next" aria-label="Halaman sambutan berikutnya">&#8250;</button>
+          </div>
+        </div>
+
+        <div class="speech-stage reveal" id="speech-stage" aria-live="polite">
+          <article class="speech-card is-active" data-speech-index="0">
+            <div class="speech-card-side">
+              <div class="speech-avatar">
+                <img
+                  src="assets/foto/ketua.jpg"
+                  alt="Foto Ketua BEM UNDA Kabinet KITA"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-fallback'); this.remove();"
+                >
+                <span class="speech-initials" aria-hidden="true">NS</span>
+              </div>
+              <span class="speech-role-badge">Ketua BEM UNDA</span>
+              <h3 class="speech-person">Nasywa Salsabiila Romadhona</h3>
+              <p class="speech-period">Kabinet KITA &middot; 2026/2027</p>
+            </div>
+
+            <div class="speech-card-body">
+              <span class="speech-quote-mark" aria-hidden="true">&ldquo;</span>
+              <blockquote class="speech-text">
+                Portal ini hadir sebagai rumah informasi yang jujur dan mudah diakses bagi seluruh mahasiswa Universitas Darwan Ali. Kami percaya organisasi mahasiswa yang kuat dimulai dari keterbukaan proses, kolaborasi lintas jurusan dan UKM, serta kerja nyata yang bisa dirasakan manfaatnya bersama.
+              </blockquote>
+              <div class="speech-card-foot">
+                <span class="speech-motto">Untuk UNDA, dari KITA semua!</span>
+                <span class="speech-swipe-hint">Klik lanjut untuk membalik halaman &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="speech-card" data-speech-index="1" hidden>
+            <div class="speech-card-side speech-card-side--alt">
+              <div class="speech-emblem-box">
+                <img src="assets/logo.png" alt="Logo Kabinet KITA" width="76" height="76">
+              </div>
+              <span class="speech-role-badge">Filosofi Gerak</span>
+              <h3 class="speech-person">Semangat KITA</h3>
+              <p class="speech-period">Kolaboratif &middot; Inovatif &middot; Transparan &middot; Akuntabel</p>
+            </div>
+
+            <div class="speech-card-body">
+              <span class="speech-quote-mark" aria-hidden="true">&ldquo;</span>
+              <blockquote class="speech-text">
+                Empat nilai KITA menjadi kompas harian seluruh divisi: membuka ruang sinergi seluas-luasnya, berani menghadirkan program adaptif, membuka catatan anggaran apa adanya, dan bertanggung jawab penuh atas setiap keputusan yang diambil bersama mahasiswa.
+              </blockquote>
+              <div class="speech-card-foot">
+                <span class="speech-motto">BEM yang baik dimulai dari dalam.</span>
+                <span class="speech-swipe-hint">Halaman 2 dari 3 &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="speech-card" data-speech-index="2" hidden>
+            <div class="speech-card-side speech-card-side--alt">
+              <div class="speech-emblem-box">
+                <img src="assets/logo_bem_unda.png" alt="Logo BEM UNDA" width="76" height="76">
+              </div>
+              <span class="speech-role-badge">Estafet Digital</span>
+              <h3 class="speech-person">Portal Lintas Periode</h3>
+              <p class="speech-period">Dirancang untuk Kabinet Berikutnya</p>
+            </div>
+
+            <div class="speech-card-body">
+              <span class="speech-quote-mark" aria-hidden="true">&ldquo;</span>
+              <blockquote class="speech-text">
+                Website ini sengaja dibangun ringan, netral, dan terdokumentasi di GitHub agar tidak berhenti di satu kepengurusan saja. Setiap kabinet baru cukup memperbarui data kegiatan, laporan keuangan, logo kabinet, dan preset warna tema untuk melanjutkan estafet transparansi di UNDA.
+              </blockquote>
+              <div class="speech-card-foot">
+                <span class="speech-motto">UNDA TERBUKA &middot; Berkelanjutan</span>
+                <span class="speech-swipe-hint">Kembali ke halaman 1 &circlearrowleft;</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="speech-dots" role="tablist" aria-label="Pilih lembar sambutan">
+          <button type="button" class="speech-dot active" role="tab" aria-selected="true" data-speech-goto="0" aria-label="Sambutan 1"></button>
+          <button type="button" class="speech-dot" role="tab" aria-selected="false" data-speech-goto="1" aria-label="Sambutan 2"></button>
+          <button type="button" class="speech-dot" role="tab" aria-selected="false" data-speech-goto="2" aria-label="Sambutan 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TENTANG BEM & KOLASE FOTO -->
     <section class="section" id="tentang">
       <div class="container">
         <div class="section-header reveal">
@@ -127,34 +282,77 @@
             <span></span><span></span><span></span><span></span><span></span><span></span>
           </div>
           <span class="eyebrow">Mengenal Organisasi</span>
-          <h2 class="section-title">TENTANG KABINET <span class="highlight-red">KITA</span></h2>
+          <h2 class="section-title">TENTANG KABINET <span class="highlight-accent">KITA</span></h2>
         </div>
 
         <div class="about-grid">
-          <div class="reveal">
+          <div class="about-content reveal">
             <p class="about-lead">
               Badan Eksekutif Mahasiswa (BEM) Universitas Darwan Ali, Kabinet KITA, hadir di Sampit, Kalimantan Tengah sebagai wadah aspirasi, kolaborasi, dan kerja nyata bagi seluruh mahasiswa UNDA.
             </p>
             <p class="about-body">
               Melalui portal ini, setiap mahasiswa dapat memantau langsung program kerja unggulan, perkembangan kegiatan bulanan, hingga catatan pengelolaan keuangan BEM secara terbuka tanpa sekat.
             </p>
+
+            <div class="about-photos" aria-label="Foto kebersamaan dan aktivitas BEM UNDA">
+              <figure class="photo-frame photo-frame--wide">
+                <img
+                  src="assets/foto/tentang-1.jpg"
+                  alt="Foto bersama pengurus BEM Universitas Darwan Ali"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-placeholder'); this.remove();"
+                >
+                <div class="photo-placeholder-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                  <span>assets/foto/tentang-1.jpg</span>
+                </div>
+              </figure>
+
+              <div class="about-photos-row">
+                <figure class="photo-frame">
+                  <img
+                    src="assets/foto/tentang-2.jpg"
+                    alt="Kegiatan koordinasi dan rapat internal BEM UNDA"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('is-placeholder'); this.remove();"
+                  >
+                  <div class="photo-placeholder-hint" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>tentang-2.jpg</span>
+                  </div>
+                </figure>
+
+                <figure class="photo-frame">
+                  <img
+                    src="assets/foto/tentang-3.jpg"
+                    alt="Kolaborasi mahasiswa Universitas Darwan Ali"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('is-placeholder'); this.remove();"
+                  >
+                  <div class="photo-placeholder-hint" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>tentang-3.jpg</span>
+                  </div>
+                </figure>
+              </div>
+            </div>
           </div>
 
           <div class="about-highlights reveal">
             <div class="highlight-box">
-              <h3><span class="highlight-red">K</span>olaboratif</h3>
+              <h3><span class="highlight-accent">K</span>olaboratif</h3>
               <p>Membuka ruang kerja sama lintas jurusan, UKM, BEM kampus lain, dan komunitas lokal Kotawaringin Timur.</p>
             </div>
             <div class="highlight-box">
-              <h3><span class="highlight-red">I</span>novatif</h3>
+              <h3><span class="highlight-accent">I</span>novatif</h3>
               <p>Menghadirkan program kerja adaptif yang menjawab kebutuhan nyata mahasiswa UNDA.</p>
             </div>
             <div class="highlight-box">
-              <h3><span class="highlight-red">T</span>ransparan</h3>
+              <h3><span class="highlight-accent">T</span>ransparan</h3>
               <p>Alokasi anggaran, dana kegiatan, dan buku kas dilaporkan berkala agar mudah diperiksa mahasiswa.</p>
             </div>
             <div class="highlight-box">
-              <h3><span class="highlight-red">A</span>kuntabel</h3>
+              <h3><span class="highlight-accent">A</span>kuntabel</h3>
               <p>Berani bertanggung jawab atas setiap keputusan dan melaporkan kinerja secara terbuka.</p>
             </div>
           </div>
@@ -162,7 +360,162 @@
       </div>
     </section>
 
-    <!-- VISI & MISI -->
+    <!-- 6. STRUKTUR 7 DIVISI -->
+    <section class="section" id="divisi">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="eyebrow">Struktur Penggerak</span>
+            <h2 class="section-title">DIVISI <span class="highlight-accent">BEM UNDA</span></h2>
+            <p class="section-desc">
+              Tujuh pilar kerja yang menjaga koordinasi internal, komunikasi publik, pengembangan prestasi, hingga kolaborasi UKM di kampus.
+            </p>
+          </div>
+          <div class="carousel-controls" aria-label="Geser kartu divisi">
+            <button type="button" class="calendar-icon-btn" id="divisi-prev" aria-label="Geser ke kiri">&#8249;</button>
+            <button type="button" class="calendar-icon-btn" id="divisi-next" aria-label="Geser ke kanan">&#8250;</button>
+          </div>
+        </div>
+
+        <div class="divisi-carousel reveal" id="divisi-carousel">
+          <article class="divisi-card">
+            <span class="divisi-code">01</span>
+            <h3>BEM Inti</h3>
+            <p>Koordinasi arah kebijakan, kesekretariatan, tata kelola keuangan, dan sinergi seluruh divisi.</p>
+          </article>
+          <article class="divisi-card">
+            <span class="divisi-code">02</span>
+            <h3>Divisi HUMAS</h3>
+            <p>Menjalin relasi eksternal, kemitraan, Podcast Humas, dan komunikasi resmi organisasi.</p>
+          </article>
+          <article class="divisi-card">
+            <span class="divisi-code">03</span>
+            <h3>Divisi KINPRES</h3>
+            <p>Mendukung kinerja, pengembangan potensi, dan prestasi akademik maupun non-akademik mahasiswa.</p>
+          </article>
+          <article class="divisi-card">
+            <span class="divisi-code">04</span>
+            <h3>Koordinator UKM</h3>
+            <p>Menghubungkan, mendampingi, dan berkolaborasi bersama seluruh Unit Kegiatan Mahasiswa di UNDA.</p>
+          </article>
+          <article class="divisi-card">
+            <span class="divisi-code">05</span>
+            <h3>Divisi PAKSIMA</h3>
+            <p>Wadah aspirasi, advokasi, dan penyelenggaraan Forum Dialog Mahasiswa bersama pimpinan kampus.</p>
+          </article>
+          <article class="divisi-card">
+            <span class="divisi-code">06</span>
+            <h3>Divisi MEDKRAF</h3>
+            <p>Desain visual, produksi konten kreatif, dokumentasi kegiatan, dan pengelolaan kanal digital.</p>
+          </article>
+          <article class="divisi-card">
+            <span class="divisi-code">07</span>
+            <h3>Divisi SARPRAS</h3>
+            <p>Pengelolaan sarana, prasarana, perlengkapan teknis, dan kesiapan logistik setiap agenda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. IDENTITAS PORTAL & FILOSOFI WARNA -->
+    <section class="section" id="identitas">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="eyebrow">Identitas &amp; Estafet</span>
+            <h2 class="section-title">IDENTITAS <span class="highlight-accent">PORTAL</span></h2>
+            <p class="section-desc">
+              Dirancang netral agar identitas logo, nama kabinet, dan tema warna mudah diserahterimakan ke kepengurusan BEM UNDA periode berikutnya.
+            </p>
+          </div>
+
+          <div class="identity-tabs" role="tablist" aria-label="Pilih tampilan identitas portal">
+            <button type="button" class="identity-tab active" role="tab" id="tab-identitas-logo" aria-selected="true" aria-controls="panel-identitas-logo">Logo &amp; Elemen</button>
+            <button type="button" class="identity-tab" role="tab" id="tab-identitas-warna" aria-selected="false" aria-controls="panel-identitas-warna">Palet Warna</button>
+          </div>
+        </div>
+
+        <div class="identity-panel reveal" role="tabpanel" id="panel-identitas-logo" aria-labelledby="tab-identitas-logo">
+          <div class="identity-grid">
+            <article class="identity-card">
+              <div class="identity-logo-box">
+                <img src="assets/logo_bem_unda.png" alt="Logo resmi BEM UNDA" width="72" height="72">
+              </div>
+              <span class="identity-kicker">Identitas Tetap</span>
+              <h3>BEM Universitas Darwan Ali</h3>
+              <p>Lambang resmi organisasi induk yang selalu dipertahankan di setiap periode kepengurusan sebagai simbol persatuan mahasiswa UNDA.</p>
+            </article>
+
+            <article class="identity-card">
+              <div class="identity-logo-box">
+                <img src="assets/logo.png" alt="Logo Kabinet KITA" width="72" height="72">
+              </div>
+              <span class="identity-kicker">Identitas Kabinet Aktif</span>
+              <h3>Kabinet KITA (2026/2027)</h3>
+              <p>Tersimpan sebagai <code>assets/logo.png</code>. Saat pergantian periode, kabinet selanjutnya cukup mengganti file ini tanpa mengubah struktur web.</p>
+            </article>
+
+            <article class="identity-card">
+              <div class="identity-logo-box identity-logo-box--wide">
+                <img src="assets/logo_diktisaintek_berdampak.png" alt="Logo Diktisaintek Berdampak">
+              </div>
+              <span class="identity-kicker">Atribut Nasional</span>
+              <h3>Diktisaintek Berdampak</h3>
+              <p>Ditempatkan sejajar di header dan footer sebagai dukungan terhadap semangat riset, inovasi, serta dampak nyata perguruan tinggi.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="identity-panel" role="tabpanel" id="panel-identitas-warna" aria-labelledby="tab-identitas-warna" hidden>
+          <div class="swatch-grid">
+            <button type="button" class="swatch-card" data-copy-hex="#0B1838">
+              <span class="swatch-color" style="background:#0B1838;"></span>
+              <span class="swatch-meta">
+                <strong>Deep Navy</strong>
+                <code>#0B1838</code>
+                <span class="swatch-desc">Integritas, profesionalisme, dan keteguhan lembaga yang netral lintas kabinet.</span>
+              </span>
+            </button>
+
+            <button type="button" class="swatch-card" data-copy-hex="#12234B">
+              <span class="swatch-color" style="background:#12234B;"></span>
+              <span class="swatch-meta">
+                <strong>Slate Navy</strong>
+                <code>#12234B</code>
+                <span class="swatch-desc">Lapisan kartu dan navigasi agar kontras teks tetap tajam di desktop maupun ponsel.</span>
+              </span>
+            </button>
+
+            <button type="button" class="swatch-card" data-copy-hex="#3B82F6">
+              <span class="swatch-color" style="background:#3B82F6;"></span>
+              <span class="swatch-meta">
+                <strong>Stellar Blue</strong>
+                <code>#3B82F6</code>
+                <span class="swatch-desc">Aksen utama tombol, penanda aktif, dan semangat kolaborasi terbuka.</span>
+              </span>
+            </button>
+
+            <button type="button" class="swatch-card" data-copy-hex="#E2E8F0">
+              <span class="swatch-color" style="background:#E2E8F0;"></span>
+              <span class="swatch-meta">
+                <strong>Cloud Slate</strong>
+                <code>#E2E8F0</code>
+                <span class="swatch-desc">Nuansa terang untuk keterbukaan tabel keuangan, proposal, dan rekap data.</span>
+              </span>
+            </button>
+          </div>
+          <p class="swatch-hint">Klik kartu warna untuk menyalin kode HEX. Untuk ganti tema kabinet baru, cukup ubah variabel di <code>:root</code> pada <code>css/style.css</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. VISI & MISI -->
     <section class="section" id="visi-misi">
       <div class="container">
         <div class="section-header reveal">
@@ -170,7 +523,7 @@
             <span></span><span></span><span></span><span></span><span></span><span></span>
           </div>
           <span class="eyebrow">Arah Gerak</span>
-          <h2 class="section-title">VISI &amp; MISI BEM <span class="highlight-red">UNDA</span></h2>
+          <h2 class="section-title">VISI &amp; MISI BEM <span class="highlight-accent">UNDA</span></h2>
         </div>
 
         <div class="visi-card reveal">
@@ -182,15 +535,15 @@
       </div>
     </section>
 
-    <!-- LIMA PROGRAM KERJA -->
+    <!-- 9. LIMA PROGRAM KERJA -->
     <section class="section" id="program">
       <div class="container">
         <div class="section-header reveal">
           <div class="section-bars" aria-hidden="true">
             <span></span><span></span><span></span><span></span><span></span><span></span>
           </div>
-          <span class="eyebrow">Program Unggulan</span>
-          <h2 class="section-title">LIMA PROGRAM KERJA</h2>
+          <span class="eyebrow">Program Kami</span>
+          <h2 class="section-title">LIMA PROGRAM <span class="highlight-accent">UTAMA</span></h2>
           <p class="section-desc">
             Lima fokus gerak Kabinet KITA untuk membangun ruang dialog, keterbukaan data, pertukaran ilmu, suara mahasiswa, dan kolaborasi lintas kampus.
           </p>
@@ -200,7 +553,113 @@
       </div>
     </section>
 
-    <!-- RINGKASAN KEUANGAN -->
+    <!-- 10. KALENDER INTERAKTIF -->
+    <section class="section" id="kalender">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="eyebrow">Timeline Interaktif</span>
+            <h2 class="section-title">KALENDER <span class="highlight-accent">KEGIATAN</span></h2>
+            <p class="section-desc">
+              Klik tanggal bertitik untuk melihat detail agenda BEM UNDA. Seluruh jadwal ditarik otomatis dari <code>js/data.js</code>.
+            </p>
+          </div>
+          <a href="kegiatan.html" class="btn btn-outline">Buka Timeline Lengkap</a>
+        </div>
+
+        <div class="calendar-shell reveal">
+          <div class="calendar-panel">
+            <div class="calendar-toolbar">
+              <div class="calendar-nav-group">
+                <button type="button" class="calendar-icon-btn" id="calendar-prev" aria-label="Bulan sebelumnya">&#8249;</button>
+                <h3 class="calendar-month-label" id="calendar-month-label">Desember 2026</h3>
+                <button type="button" class="calendar-icon-btn" id="calendar-next" aria-label="Bulan berikutnya">&#8250;</button>
+              </div>
+              <button type="button" class="calendar-today-btn" id="calendar-today">Hari Ini</button>
+            </div>
+
+            <div class="calendar-quick-months" id="calendar-quick-months" aria-label="Lompat cepat ke bulan yang memiliki agenda"></div>
+
+            <div class="calendar-weekdays" aria-hidden="true">
+              <span>Min</span><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid" role="grid" aria-label="Kalender bulanan kegiatan BEM UNDA"></div>
+
+            <div class="calendar-legend">
+              <span><i class="legend-dot legend-dot--done" aria-hidden="true"></i> Terlaksana</span>
+              <span><i class="legend-dot legend-dot--plan" aria-hidden="true"></i> Rencana</span>
+            </div>
+          </div>
+
+          <aside class="calendar-detail" aria-live="polite">
+            <span class="calendar-detail-kicker">Event Details</span>
+            <h3 class="calendar-detail-date" id="calendar-detail-date">Pilih tanggal</h3>
+            <div class="calendar-detail-list" id="calendar-detail-list">
+              <p class="calendar-empty">Memuat agenda kegiatan...</p>
+            </div>
+
+            <div class="calendar-undated">
+              <button type="button" class="calendar-undated-toggle" id="calendar-undated-toggle" aria-expanded="false" aria-controls="calendar-undated-list">
+                Agenda rentang / belum bertanggal <span aria-hidden="true">&#9662;</span>
+              </button>
+              <ul class="calendar-undated-list" id="calendar-undated-list" hidden></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. SOROTAN TERKINI -->
+    <section class="section" id="sorotan">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="eyebrow">Edisi 2026/2027</span>
+            <h2 class="section-title">SOROTAN <span class="highlight-accent">TERKINI</span></h2>
+            <p class="section-desc">
+              Ringkasan kegiatan dan pencatatan terbaru yang otomatis ditarik dari arsip kegiatan dan laporan keuangan BEM UNDA.
+            </p>
+          </div>
+          <a href="info.html" class="btn btn-outline">Lihat Info Terbaru</a>
+        </div>
+
+        <div class="magazine-grid reveal" id="magazine-grid">
+          <article class="mag-feature" id="mag-feature">
+            <div class="mag-feature-media">
+              <img src="assets/foto/galeri-1.jpg" alt="Sorotan utama kegiatan BEM UNDA" loading="lazy" onerror="this.remove()">
+              <span class="mag-badge">Sorotan Utama</span>
+            </div>
+            <div class="mag-feature-body">
+              <span class="mag-date" id="mag-feature-date">-</span>
+              <h3 class="mag-feature-title" id="mag-feature-title">Memuat sorotan kegiatan...</h3>
+              <p class="mag-feature-excerpt" id="mag-feature-excerpt">Rekam jejak kegiatan terbaru Badan Eksekutif Mahasiswa Universitas Darwan Ali.</p>
+              <a href="kegiatan.html" class="mag-cta">Jelajahi Semua Agenda &rarr;</a>
+            </div>
+          </article>
+
+          <div class="mag-side-list" id="mag-side-list"></div>
+        </div>
+
+        <div class="mini-ticker" aria-hidden="true">
+          <div class="mini-ticker-track">
+            <span>UNDA TERBUKA &bull; Kabinet KITA 2026/2027</span>
+            <span>Kolaboratif &bull; Inovatif &bull; Transparan &bull; Akuntabel</span>
+            <span>BEM Universitas Darwan Ali &bull; Sampit</span>
+            <span>UNDA TERBUKA &bull; Kabinet KITA 2026/2027</span>
+            <span>Kolaboratif &bull; Inovatif &bull; Transparan &bull; Akuntabel</span>
+            <span>BEM Universitas Darwan Ali &bull; Sampit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. RINGKASAN KEUANGAN -->
     <section class="section" id="ringkasan-keuangan">
       <div class="container">
         <div class="section-header section-header--split reveal">
@@ -209,7 +668,7 @@
               <span></span><span></span><span></span><span></span><span></span><span></span>
             </div>
             <span class="eyebrow">Transparansi Anggaran</span>
-            <h2 class="section-title">RINGKASAN KEUANGAN</h2>
+            <h2 class="section-title">RINGKASAN <span class="highlight-accent">KEUANGAN</span></h2>
             <p class="section-desc">
               Gambaran singkat dana disetujui, realisasi terlapor, serta posisi saldo kas terakhir.
             </p>
@@ -245,7 +704,7 @@
       </div>
     </section>
 
-    <!-- KEGIATAN TERBARU -->
+    <!-- 13. KEGIATAN TERBARU -->
     <section class="section" id="kegiatan-terbaru">
       <div class="container">
         <div class="section-header section-header--split reveal">
@@ -254,7 +713,7 @@
               <span></span><span></span><span></span><span></span><span></span><span></span>
             </div>
             <span class="eyebrow">Rekam Jejak</span>
-            <h2 class="section-title">KEGIATAN TERBARU</h2>
+            <h2 class="section-title">KEGIATAN <span class="highlight-accent">TERBARU</span></h2>
             <p class="section-desc">
               Agenda terbaru yang baru saja terlaksana maupun rencana kegiatan mendatang.
             </p>
@@ -266,7 +725,181 @@
       </div>
     </section>
 
-    <!-- KONTAK -->
+    <!-- 14. BANNER RUANG LAYANAN -->
+    <section class="section" id="layanan">
+      <div class="container">
+        <div class="spotlight-banner reveal">
+          <div class="spotlight-copy">
+            <span class="eyebrow">Layanan Mahasiswa</span>
+            <h2 class="spotlight-title">AKSES CEPAT <span class="highlight-accent">LAYANAN BEM</span></h2>
+            <p class="section-desc">
+              Cek status iuran pribadi dengan NPM &amp; PIN, unduh dokumen Proposal/LPJ, atau ikuti pengumuman resmi langsung dari satu pintu.
+            </p>
+            <div class="hero-actions" style="margin-top:22px;">
+              <a href="cek-iuran.html" class="btn btn-primary">Cek Iuran Sekarang</a>
+              <a href="info.html" class="btn btn-outline">Info Terbaru</a>
+            </div>
+          </div>
+
+          <div class="service-shortcut-grid">
+            <a href="cek-iuran.html" class="service-tile">
+              <span class="service-tile-num">01</span>
+              <strong>Cek Iuran Mahasiswa</strong>
+              <span>Verifikasi pembayaran pribadi menggunakan NPM &amp; PIN 6 digit.</span>
+            </a>
+            <a href="keuangan.html" class="service-tile">
+              <span class="service-tile-num">02</span>
+              <strong>Proposal &amp; LPJ</strong>
+              <span>Akses dokumen pengajuan anggaran, buku kas, dan rekap kelas.</span>
+            </a>
+            <a href="kegiatan.html" class="service-tile">
+              <span class="service-tile-num">03</span>
+              <strong>Arsip Kegiatan</strong>
+              <span>Telusuri daftar kegiatan terlaksana dan agenda mendatang.</span>
+            </a>
+            <a href="info.html" class="service-tile">
+              <span class="service-tile-num">04</span>
+              <strong>Info Terbaru</strong>
+              <span>Pengumuman kampus, kabar kegiatan, dan informasi penting BEM.</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. KANAL MEDIA & PODCAST -->
+    <section class="section" id="kanal-media">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-bars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <span class="eyebrow">Suara &amp; Publikasi</span>
+          <h2 class="section-title">KANAL MEDIA <span class="highlight-accent">RESMI</span></h2>
+          <p class="section-desc">
+            Ikuti dokumentasi kegiatan, Reels informasi, serta tayangan Warung Cerita dan Podcast Humas langsung di kanal resmi BEM UNDA.
+          </p>
+        </div>
+
+        <div class="media-grid reveal">
+          <a href="https://www.instagram.com/bemunda_official/" target="_blank" rel="noopener noreferrer" class="media-card">
+            <span class="media-platform">Instagram</span>
+            <h3>Kabar &amp; Dokumentasi</h3>
+            <p>Update pengumuman, poster kegiatan, dan arsip visual harian @bemunda_official.</p>
+            <span class="media-cta">Buka Instagram &rarr;</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@bemunda_official" target="_blank" rel="noopener noreferrer" class="media-card">
+            <span class="media-platform">TikTok</span>
+            <h3>Warung Cerita &amp; Reels</h3>
+            <p>Video pendek berisi cerita mahasiswa, rekap keseruan acara, dan info cepat kampus.</p>
+            <span class="media-cta">Buka TikTok &rarr;</span>
+          </a>
+
+          <a href="https://www.youtube.com/@bemunda_official" target="_blank" rel="noopener noreferrer" class="media-card">
+            <span class="media-platform">YouTube</span>
+            <h3>Podcast &amp; Aftermovie</h3>
+            <p>Tayangan penuh Podcast Humas, diskusi tematik, serta dokumentasi kegiatan besar BEM.</p>
+            <span class="media-cta">Buka YouTube &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. GALERI DOKUMENTASI + LIGHTBOX -->
+    <section class="section" id="galeri">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="eyebrow">Dokumentasi</span>
+            <h2 class="section-title">GALERI <span class="highlight-accent">KEGIATAN</span></h2>
+            <p class="section-desc">
+              Arsip visual kegiatan BEM UNDA yang dapat terus diperbarui di setiap periode kepengurusan.
+            </p>
+          </div>
+          <a href="https://www.instagram.com/bemunda_official/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Selengkapnya di Instagram</a>
+        </div>
+
+        <div class="gallery-grid reveal" id="galeri-grid">
+          <figure class="gallery-card photo-frame" data-lightbox>
+            <img src="assets/foto/galeri-1.jpg" alt="Pelantikan BEM Kabinet KITA Periode 2026/2027" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder'); this.remove();">
+            <div class="photo-placeholder-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>assets/foto/galeri-1.jpg</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Seremoni · 30 Jul 2026</span>
+              <span class="gallery-title">Pelantikan BEM Kabinet KITA</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card photo-frame" data-lightbox>
+            <img src="assets/foto/galeri-2.jpg" alt="Pelaksanaan Upacara dan Lomba 17 Agustus 2026" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder'); this.remove();">
+            <div class="photo-placeholder-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>assets/foto/galeri-2.jpg</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Kemerdekaan · 17 Agu 2026</span>
+              <span class="gallery-title">Upacara &amp; Lomba 17 Agustus</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card photo-frame" data-lightbox>
+            <img src="assets/foto/galeri-3.jpg" alt="PKKMB Universitas Darwan Ali 2026" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder'); this.remove();">
+            <div class="photo-placeholder-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>assets/foto/galeri-3.jpg</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Kampus · 2–6 Sep 2026</span>
+              <span class="gallery-title">PKKMB UNDA 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card photo-frame" data-lightbox>
+            <img src="assets/foto/galeri-4.jpg" alt="Sesi belajar peer-to-peer Pinjam Ilmu" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder'); this.remove();">
+            <div class="photo-placeholder-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>assets/foto/galeri-4.jpg</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Edukasi · Sep–Des 2026</span>
+              <span class="gallery-title">Pinjam Ilmu</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card photo-frame" data-lightbox>
+            <img src="assets/foto/galeri-5.jpg" alt="UKM Fest antar Unit Kegiatan Mahasiswa" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder'); this.remove();">
+            <div class="photo-placeholder-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>assets/foto/galeri-5.jpg</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Kolaborasi · Okt &amp; Des 2026</span>
+              <span class="gallery-title">UKM Fest 1 &amp; 2</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card photo-frame" data-lightbox>
+            <img src="assets/foto/galeri-6.jpg" alt="Forum Dialog Mahasiswa bersama pimpinan universitas" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder'); this.remove();">
+            <div class="photo-placeholder-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>assets/foto/galeri-6.jpg</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Aspirasi · 29 Sep 2026</span>
+              <span class="gallery-title">Forum Dialog Mahasiswa</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17. KONTAK -->
     <section class="section" id="kontak">
       <div class="container">
         <div class="section-header reveal">
@@ -274,7 +907,7 @@
             <span></span><span></span><span></span><span></span><span></span><span></span>
           </div>
           <span class="eyebrow">Terhubung Dengan Kami</span>
-          <h2 class="section-title">KONTAK &amp; SEKRETARIAT</h2>
+          <h2 class="section-title">KONTAK &amp; <span class="highlight-accent">SEKRETARIAT</span></h2>
         </div>
 
         <div class="contact-grid">
@@ -286,6 +919,10 @@
             <div class="contact-row">
               <span class="contact-label">Email Resmi</span>
               <span class="contact-value"><a href="mailto:bem@unda.ac.id">bem@unda.ac.id</a></span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Website Universitas</span>
+              <span class="contact-value"><a href="https://unda.ac.id/" target="_blank" rel="noopener noreferrer">unda.ac.id</a></span>
             </div>
           </div>
 
@@ -314,6 +951,16 @@
     </section>
   </main>
 
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Pratinjau foto dokumentasi">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup foto">&times;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightbox-img">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <div class="copy-toast" id="copy-toast" role="status" aria-live="polite"></div>
+
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -325,7 +972,7 @@
                 <img src="assets/logo.png" alt="Logo Kabinet KITA" class="brand-logo" width="42" height="42">
               </span>
               <span class="brand-text">
-                <span class="brand-name">BEM <span class="highlight-red">UNDA</span></span>
+                <span class="brand-name">BEM <span class="highlight-accent">UNDA</span></span>
                 <span class="brand-sub">Kabinet KITA · Sampit</span>
               </span>
             </a>
@@ -341,6 +988,8 @@
           <span class="contact-label">Halaman</span>
           <ul class="footer-links">
             <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil-kabinet.html">Profil Kabinet</a></li>
+            <li><a href="sejarah-bem.html">Sejarah BEM</a></li>
             <li><a href="keuangan.html">Laporan Keuangan</a></li>
             <li><a href="kegiatan.html">Laporan Kegiatan</a></li>
             <li><a href="info.html">Info Terbaru</a></li>
@@ -373,5 +1022,6 @@
 
   <script src="js/data.js"></script>
   <script src="js/script.js"></script>
+  <script src="js/home-enhancements.js"></script>
 </body>
 </html>
