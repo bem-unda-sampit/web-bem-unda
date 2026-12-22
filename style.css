@@ -1600,3 +1600,173 @@ h2 {
     transform: none;
   }
 }
+
+/* ==========================================================================
+   ANIMASI INTERAKTIF & PLAYFUL MICRO-INTERACTIONS
+   ========================================================================== */
+
+/* 1. Garis Progres Scroll di Paling Atas Layar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, #ffffff 0%, #ff4d6d 60%, var(--accent-red) 100%);
+  z-index: 9999;
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+/* 2. Titik Merah Badge Berdenyut */
+.badge-dot {
+  animation: pulseDot 2s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+  }
+  50% {
+    transform: scale(1.25);
+    box-shadow: 0 0 0 6px rgba(255, 0, 0, 0);
+  }
+}
+
+/* 3. Logo Goyang Lucu Saat Di-hover */
+.brand:hover .brand-logo {
+  animation: wiggleLogo 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.brand:hover .brand-logo:nth-child(2) {
+  animation-delay: 0.08s;
+}
+
+@keyframes wiggleLogo {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-10deg) scale(1.1); }
+  50% { transform: rotate(8deg) scale(1.1); }
+  75% { transform: rotate(-4deg) scale(1.05); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+
+/* 4. Ornamen Balok Putih Memanjang Bergantian */
+.section-bars span {
+  transform-origin: left center;
+  animation: barPop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.section-bars span:nth-child(1) { animation-delay: 0.05s; }
+.section-bars span:nth-child(2) { animation-delay: 0.12s; }
+.section-bars span:nth-child(3) { animation-delay: 0.19s; }
+.section-bars span:nth-child(4) { animation-delay: 0.26s; }
+.section-bars span:nth-child(5) { animation-delay: 0.33s; }
+.section-bars span:nth-child(6) { animation-delay: 0.40s; }
+
+@keyframes barPop {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* 5. Kartu Hero Melayang Pelan & Siap Efek 3D Tilt */
+.hero-card {
+  animation: floatCard 5.5s ease-in-out infinite;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.hero-card:hover {
+  animation-play-state: paused;
+  box-shadow: 0 20px 45px rgba(255, 0, 0, 0.12), 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+@keyframes floatCard {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+/* 6. Tombol & Kartu Memantul Empuk (Bouncy Spring) */
+.btn,
+.program-card,
+.misi-item,
+.activity-card,
+.summary-card,
+.highlight-box,
+.stat-mini,
+.social-btn,
+.social-icon-only,
+.filter-tab,
+.timeline-item {
+  transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1),
+              background 0.25s ease,
+              border-color 0.25s ease,
+              box-shadow 0.3s ease,
+              color 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
+}
+
+.btn:active,
+.filter-tab:active {
+  transform: translateY(0) scale(0.96);
+}
+
+.program-card:hover,
+.summary-card:hover,
+.activity-card:hover,
+.highlight-box:hover,
+.timeline-item:hover {
+  transform: translateY(-5px) scale(1.015);
+  box-shadow: 0 16px 32px rgba(3, 0, 1, 0.38);
+}
+
+.misi-item:hover {
+  transform: translateX(6px);
+}
+
+.misi-item:hover .misi-num {
+  transform: rotate(-6deg) scale(1.1);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.stat-mini:hover {
+  transform: translateY(-4px) scale(1.03);
+  border-color: var(--border-dark-strong);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.social-btn:hover,
+.social-icon-only:hover {
+  transform: translateY(-4px) rotate(-3deg) scale(1.06);
+}
+
+/* 7. Animasi Reveal Lebih Empuk */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px) scale(0.98);
+  transition: opacity 0.55s ease, transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Matikan semua animasi jika user mengaktifkan Reduce Motion */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress,
+  .badge-dot,
+  .hero-card,
+  .section-bars span {
+    animation: none !important;
+  }
+}

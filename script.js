@@ -1,6 +1,6 @@
 /* ==========================================================================
    BEM UNDA — KABINET KITA
-   Script Utama: Membaca variabel DATA dari data.js
+   Script Utama: Membaca variabel DATA dari data.js + Animasi Interaktif
    ========================================================================== */
 
 (function () {
@@ -16,6 +16,8 @@
     'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
     'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
   ];
+
+  const REDUCE_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Utilitas ---------- */
 
@@ -58,6 +60,32 @@
     if (el) el.textContent = teks;
   }
 
+  function animateNumber(id, target) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (REDUCE_MOTION || typeof target !== 'number') {
+      el.textContent = String(target);
+      return;
+    }
+
+    const durasi = 900;
+    const mulai = performance.now();
+
+    function frame(sekarang) {
+      const progres = Math.min((sekarang - mulai) / durasi, 1);
+      // Ease-out cubic biar melambat halus di akhir
+      const eased = 1 - Math.pow(1 - progres, 3);
+      el.textContent = String(Math.round(eased * target));
+      if (progres < 1) {
+        requestAnimationFrame(frame);
+      } else {
+        el.textContent = String(target);
+      }
+    }
+
+    requestAnimationFrame(frame);
+  }
+
   function ambilSaldoTerakhir(daftar) {
     if (!Array.isArray(daftar) || daftar.length === 0) return null;
     const terakhir = daftar[daftar.length - 1];
@@ -66,7 +94,6 @@
 
   function ekstrakBulanTahun(tanggalTeks) {
     if (!tanggalTeks) return '';
-    // Format di data.keuangan: "09 Juli 2026" -> "Juli 2026"
     const bagian = tanggalTeks.trim().split(/\s+/);
     if (bagian.length >= 3) {
       return bagian.slice(1).join(' ');
@@ -74,7 +101,44 @@
     return tanggalTeks.trim();
   }
 
-  /* ---------- Navigasi Mobile & Animasi Reveal ---------- */
+  /* ---------- Fitur Interaktif: Scroll Progress, Tilt, Navbar, Reveal ---------- */
+
+  function initScrollProgress() {
+    if (REDUCE_MOTION) return;
+    const bar = document.createElement('div');
+    bar.className = 'scroll-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.prepend(bar);
+
+    function update() {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const persen = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      bar.style.width = persen + '%';
+    }
+
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  }
+
+  function initHeroCardTilt() {
+    if (REDUCE_MOTION) return;
+    const card = document.querySelector('.hero-card');
+    if (!card) return;
+
+    card.addEventListener('mousemove', function (e) {
+      const rect = card.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      const rotateX = (-y * 8).toFixed(2);
+      const rotateY = (x * 8).toFixed(2);
+      card.style.transform = 'perspective(700px) rotateX(' + rotateX + 'deg) rotateY(' + rotateY + 'deg) translateY(-4px)';
+    });
+
+    card.addEventListener('mouseleave', function () {
+      card.style.transform = '';
+    });
+  }
 
   function initNavbar() {
     const toggle = document.getElementById('nav-toggle');
@@ -104,11 +168,17 @@
     const elemen = document.querySelectorAll('.reveal');
     if (!elemen.length) return;
 
-    const kurangiGerak = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (kurangiGerak || !('IntersectionObserver' in window)) {
+    if (REDUCE_MOTION || !('IntersectionObserver' in window)) {
       elemen.forEach(function (el) { el.classList.add('is-visible'); });
       return;
     }
+
+    // Beri jeda berurutan (stagger) untuk item di dalam grid/list
+    document.querySelectorAll('.misi-list, .program-grid, .activity-preview-list').forEach(function (parent) {
+      parent.querySelectorAll('.reveal').forEach(function (child, idx) {
+        child.style.transitionDelay = Math.min(idx * 75, 350) + 'ms';
+      });
+    });
 
     const observer = new IntersectionObserver(function (entries, obs) {
       entries.forEach(function (entry) {
@@ -131,10 +201,10 @@
     const jumlahSelesai = DATA.kegiatan.filter(function (k) { return k.status === 'selesai'; }).length;
     const jumlahRencana = DATA.kegiatan.filter(function (k) { return k.status === 'rencana'; }).length;
 
-    setText('stat-program', String(DATA.program.length));
-    setText('stat-kegiatan-selesai', String(jumlahSelesai));
-    setText('stat-kegiatan-rencana', String(jumlahRencana));
-    setText('stat-pengajuan', String(DATA.keuangan.length));
+    animateNumber('stat-program', DATA.program.length);
+    animateNumber('stat-kegiatan-selesai', jumlahSelesai);
+    animateNumber('stat-kegiatan-rencana', jumlahRencana);
+    animateNumber('stat-pengajuan', DATA.keuangan.length);
 
     // Visi & Misi
     setText('visi-text', DATA.visi);
@@ -209,6 +279,8 @@
         );
       }).join('');
     }
+
+    initHeroCardTilt();
   }
 
   /* ---------- Halaman 2: Laporan Keuangan (keuangan.html) ---------- */
@@ -263,7 +335,6 @@
     );
     setText('keu-jumlah-pengajuan', DATA.keuangan.length + ' Pengajuan');
 
-    // Isi opsi filter kategori & bulan
     const selectKategori = document.getElementById('filter-kategori');
     const selectBulan = document.getElementById('filter-bulan');
     const inputCari = document.getElementById('filter-search-keuangan');
@@ -362,7 +433,6 @@
     if (selectBulan) selectBulan.addEventListener('change', renderTabelKeuangan);
     renderTabelKeuangan();
 
-    // Dana Pak Wendy & Buku Kas
     const saldoWendy = ambilSaldoTerakhir(DATA.danaPakWendy);
     const saldoBendahara = ambilSaldoTerakhir(DATA.kasBendahara);
     const saldoRekening = ambilSaldoTerakhir(DATA.kasRekening);
@@ -379,7 +449,6 @@
   /* ---------- Halaman 3: Laporan Kegiatan (kegiatan.html) ---------- */
 
   function tentukanLabelBulanKegiatan(item, bulanSebelumnya) {
-    // 1. Jika ada tanggal ISO (misal "2026-07-24")
     if (item.tanggal && /^\d{4}-\d{2}-\d{2}$/.test(item.tanggal)) {
       const parts = item.tanggal.split('-');
       const tahun = parts[0];
@@ -389,7 +458,6 @@
       }
     }
 
-    // 2. Jika tanggal null, baca petunjuk dari tanggalTeks
     const teks = (item.tanggalTeks || '').toLowerCase();
     const petaBulan = [
       { pola: /\b(jan|januari)\b/, nama: 'Januari' },
@@ -431,7 +499,6 @@
       return bulanKetemu + ' ' + tahun;
     }
 
-    // 3. Jika "Tanggal belum diisi", ikuti kelompok bulan sebelumnya agar urutan data tetap terjaga
     return bulanSebelumnya || 'Tanggal Belum Dilaporkan';
   }
 
@@ -442,11 +509,10 @@
     const selesai = DATA.kegiatan.filter(function (k) { return k.status === 'selesai'; }).length;
     const rencana = DATA.kegiatan.filter(function (k) { return k.status === 'rencana'; }).length;
 
-    setText('keg-total', String(total));
-    setText('keg-selesai', String(selesai));
-    setText('keg-rencana', String(rencana));
+    animateNumber('keg-total', total);
+    animateNumber('keg-selesai', selesai);
+    animateNumber('keg-rencana', rencana);
 
-    // Tetapkan label bulan terlebih dahulu sesuai urutan asli di data.js
     let bulanAktif = '';
     const kegiatanDenganBulan = DATA.kegiatan.map(function (item) {
       const labelBulan = tentukanLabelBulanKegiatan(item, bulanAktif);
@@ -489,7 +555,6 @@
         return;
       }
 
-      // Kelompokkan per bulan tanpa mengubah urutan asli data
       const grup = [];
       hasil.forEach(function (item) {
         const terakhir = grup[grup.length - 1];
@@ -553,6 +618,7 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     initNavbar();
+    initScrollProgress();
 
     if (typeof DATA === 'undefined') {
       console.error('Variabel DATA tidak ditemukan. Pastikan file data.js dimuat sebelum script.js.');
