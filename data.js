@@ -504,7 +504,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 300000,
-      "sisa": 0
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Lomba Badminton Lomba Jelawat HNR 2026",
+        "url": "https://docs.google.com/document/d/1jhk5bdmseerthm7gccN-6zshmrMc9HHN/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Pengajuan Dana Badminton",
+        "url": "https://drive.google.com/file/d/103ue1cPhyxbRwO89Tl3nUjQMLln6UyLe/view?usp=drive_link"
+      }
     },
     {
       "no": 2,
@@ -525,7 +533,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 3138100,
-      "sisa": 11900
+      "sisa": 11900,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Lomba Basket",
+        "url": "https://drive.google.com/file/d/1Wrq82wtWqbJlafumegAvsyhPohTN_1ao/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ Pengajuan Dana Lomba Basket",
+        "url": "https://drive.google.com/file/d/1TaWcJqXFemQljQJyQQhUItSIfs5gdC75/view?usp=drive_link"
+      }
     },
     {
       "no": 3,
@@ -542,7 +558,15 @@ const DATA = {
       ],
       "tambahan": 1122000,
       "realisasi": 5950000,
-      "sisa": 172000
+      "sisa": 172000,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Upacara  & Lomba 17 Agustus",
+        "url": "https://drive.google.com/file/d/1NVtmkfyuPc9JMLq3BZe4pr6ag9FMzcq-/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ Upacara & Lomba 17 Agustus",
+        "url": "https://docs.google.com/document/d/1wC2KNJgZgWgbi-7lQAWggvkbE0tcWIDU/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      }
     },
     {
       "no": 4,
@@ -559,7 +583,12 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 1380000,
-      "sisa": 0
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Penggalangan Dana NTT dan Karhutla",
+        "url": "https://drive.google.com/file/d/1VEP6N3p0HZvNlEQHE9eqgiApZO09qR5z/view?usp=drive_link"
+      },
+      "lpj": null
     },
     {
       "no": 5,
@@ -576,7 +605,15 @@ const DATA = {
       ],
       "tambahan": 2140000,
       "realisasi": 12468125,
-      "sisa": 521875
+      "sisa": 521875,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana PKKMB 2026",
+        "url": "https://drive.google.com/file/d/1NsIvvO3GAzJA5lsi74MsCEoDsyphQ19D/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ PKKMB 2026",
+        "url": "https://docs.google.com/document/d/12DKbdYniiT30ZnRaTThvpZPM-ovHLbkz/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      }
     },
     {
       "no": 6,
@@ -597,7 +634,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": null,
-      "sisa": null
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana KMI Expo Kumpul Sini 2026",
+        "url": "https://drive.google.com/file/d/1GjRZZ6xOXA2mOZWY6qLcCg0QaUh2C5mB/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ KMI EXPO 2026 (Kumpul Sini)",
+        "url": "https://drive.google.com/file/d/1iUZn9-infD7_-v9nbWdB2_C3gtMXkJWF/view?usp=drive_link"
+      }
     },
     {
       "no": 7,
@@ -613,8 +658,16 @@ const DATA = {
         }
       ],
       "tambahan": 0,
-      "realisasi": null,
-      "sisa": null
+      "realisasi": 1480000,
+      "sisa": 2260000,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Asan Fair",
+        "url": "https://docs.google.com/document/d/1rSvdxStqXo3PHhNauGVQauCHL0c7l9Pf/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Pengajuan Dana Lomba Asan Fair",
+        "url": "https://drive.google.com/file/d/1MTEqEhFRQJpndwT3nMPdgQ69p6Qly_IR/view?usp=sharing"
+      }
     },
     {
       "no": 8,
@@ -631,7 +684,12 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 564000,
-      "sisa": 0
+      "sisa": null,
+      "proposal": null,
+      "lpj": {
+        "teks": "LPJ Mahasiswa Agribisnis Lomba",
+        "url": "https://drive.google.com/file/d/1_XHB1_VO5QVN4n-mbCdHevm-W-_ruQwn/view?usp=drive_link"
+      }
     },
     {
       "no": 9,
@@ -648,7 +706,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 858200,
-      "sisa": null
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Pengadaan Bola Basket UKM Basket",
+        "url": "https://docs.google.com/document/d/1IvnIcovwV7OYNGGOZfp529UoSYeyAqI9/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Pengadaan Bola Basket UKM Basket",
+        "url": "https://docs.google.com/document/d/1Wdt3Cxu05UTkXG4cilE8RGN8yiW9Mv34/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      }
     },
     {
       "no": 10,
@@ -665,7 +731,15 @@ const DATA = {
       ],
       "tambahan": 545000,
       "realisasi": 921000,
-      "sisa": 0
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Pinjam Ilmu Batch 1",
+        "url": "https://drive.google.com/file/d/1o3iEg9bl9p8ZRbekc9FSKPSc-2SOloQ0/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ Pinjam Ilmu Batch 1",
+        "url": "https://docs.google.com/document/d/1g1MwX4RNdpjIBAbHXDWLd4w1JVEHWm7W/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      }
     },
     {
       "no": 11,
@@ -682,7 +756,12 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 150000,
-      "sisa": 0
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Lomba Film Pendek Karhutla \"GELORA\"",
+        "url": "https://drive.google.com/file/d/10jfbKSScAw_TYFbJQEOPRO-oQ-l_NMGY/view?usp=drive_link"
+      },
+      "lpj": null
     },
     {
       "no": 12,
@@ -699,7 +778,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 1080000,
-      "sisa": 1000000
+      "sisa": 1000000,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana FLS",
+        "url": "https://drive.google.com/file/d/13l_8OY_Xo-SOEmkADkEVl0HYQ-tynOmP/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ Pengajuan Dana Delegasi FLS",
+        "url": "https://drive.google.com/file/d/1CjXFRAEUdNcaf2c6JlPDnjSoDbow2uiZ/view?usp=drive_link"
+      }
     },
     {
       "no": 13,
@@ -714,9 +801,17 @@ const DATA = {
           "jumlah": 227000
         }
       ],
-      "tambahan": 0,
-      "realisasi": null,
-      "sisa": null
+      "tambahan": 73000,
+      "realisasi": 226000,
+      "sisa": 74000,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Pinjam Ilmu Batch 2",
+        "url": "https://drive.google.com/file/d/1x-5P2tIG7oSSGQGRotNLuphQNnlxHYkR/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ Pinjam Ilmu Batch 2",
+        "url": "https://drive.google.com/file/d/1UBogGumdog0vMphDIFpEeMbnJAT5BIUN/view?usp=drive_link"
+      }
     },
     {
       "no": 14,
@@ -737,7 +832,15 @@ const DATA = {
       ],
       "tambahan": 2000000,
       "realisasi": 1344500,
-      "sisa": 655500
+      "sisa": 655500,
+      "proposal": {
+        "teks": "Proposal Proker UKM Fest 1 Lomba Cerdas Cermat",
+        "url": ""
+      },
+      "lpj": {
+        "teks": "LPJ Proker UKM Fest 1 Lomba Cerdas Cermat",
+        "url": "https://docs.google.com/document/d/16fJuqmzExby7yku_M38WKDMW6KCE31ar/edit?usp=drive_link&ouid=114652221674609103471&rtpof=true&sd=true"
+      }
     },
     {
       "no": 15,
@@ -754,24 +857,40 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 230000,
-      "sisa": 4000
+      "sisa": 4000,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Pinjam Ilmu Batch 3",
+        "url": "https://docs.google.com/document/d/1tZpzh91ygPKTZcEv5QCZHilqidHVF1c-/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Pinjam Ilmu Batch 3",
+        "url": "https://drive.google.com/file/d/1ZSRgY64O8dz8f4rEpANA_E1SRgPEv8D0/view?usp=drive_link"
+      }
     },
     {
       "no": 16,
       "tanggal": "27 Oktober 2026",
       "kategori": "Kegiatan Internal BEM",
       "keterangan": "Pinjam Ilmu Batch 4",
-      "diajukan": 230000,
-      "disetujui": 230000,
+      "diajukan": 200000,
+      "disetujui": 200000,
       "sumber": [
         {
           "nama": "BEM",
           "jumlah": 230000
         }
       ],
-      "tambahan": 0,
-      "realisasi": null,
-      "sisa": null
+      "tambahan": 30000,
+      "realisasi": 227000,
+      "sisa": 3000,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Pilnjam ilmu Batch 4",
+        "url": "https://docs.google.com/document/d/1vSIZ0PEx4AkA4Qvi-lljBuqP63HOGrW1/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Pinjam Ilmu Batch 4",
+        "url": "https://drive.google.com/file/d/1xfvEhGwil2OI--13DLoetav0KGMMZb6Z/view?usp=drive_link"
+      }
     },
     {
       "no": 17,
@@ -792,7 +911,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 2772000,
-      "sisa": 0
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Lomba Tari UKM Germani",
+        "url": "https://docs.google.com/document/d/1Ha5H5anuDETrlOz5nwx__uXA4ArA9aiK/edit?usp=drive_link&ouid=114652221674609103471&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Pengajuan Dana Lomba Tari UKM Germani",
+        "url": "https://drive.google.com/file/d/1_57hD8qc9FYIjRKKAbzbk4Kem0eVXINo/view?usp=drive_link"
+      }
     },
     {
       "no": 18,
@@ -813,7 +940,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 10154065,
-      "sisa": 645935
+      "sisa": 645935,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Delegasi Rakernas BEM SI Ternate",
+        "url": "https://drive.google.com/file/d/16RQyS882WWK0g5DmoZBUkQL09f2jFkn6/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ Penggunaan Dana Delegasi Rakernas BEM SI",
+        "url": "https://drive.google.com/file/d/18kB5Fff9ya83JIT3tJ_R06YYKwRyzLHB/view?usp=drive_link"
+      }
     },
     {
       "no": 19,
@@ -830,7 +965,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 2750000,
-      "sisa": 0
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengadaan Printer Baru BEM",
+        "url": "https://docs.google.com/document/d/1ujIK4JtHjKeT6-0yptydTUPTGevhgT5U/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Pengadaan Printer Baru BEM",
+        "url": "https://drive.google.com/file/d/1A9t-phcKmnBtQt9kpmjozYUjHVJqEYkA/view?usp=drive_link"
+      }
     },
     {
       "no": 20,
@@ -847,15 +990,23 @@ const DATA = {
       ],
       "tambahan": 30000,
       "realisasi": 130000,
-      "sisa": 0
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Proker Podcast Humas x Bea Cukai Sampit",
+        "url": "https://docs.google.com/document/d/1ltL-sCq6JXqKQAuhKiiFEmnzc9V-2abC/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Proker Podcast Humas x Bea Cukai Sampit",
+        "url": "https://drive.google.com/file/d/1PJ3LjSkGJtFyDlUIzFzbqkKOojj_fcrs/view?usp=drive_link"
+      }
     },
     {
       "no": 21,
       "tanggal": "23 November 2026",
       "kategori": "Kegiatan Internal BEM",
       "keterangan": "Program Kerja BEM - UKM Fest 2 Lomba Master Chef",
-      "diajukan": 3076000,
-      "disetujui": 3076000,
+      "diajukan": 2300000,
+      "disetujui": 2300000,
       "sumber": [
         {
           "nama": "UNIVERSITAS",
@@ -868,7 +1019,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 1912200,
-      "sisa": 1163800
+      "sisa": 387800,
+      "proposal": {
+        "teks": "Proposal UKM Fest 2 - Lomba Master Chef antar UKM",
+        "url": "https://docs.google.com/document/d/1qKYCxPkv8jNQoItC9DN10H9JcWpVN5l_/edit?usp=drive_link&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Penggunaan Dana UKM Fest 2 - Master Chef",
+        "url": "https://drive.google.com/file/d/1rQUd-ZU36qOgEyvdYpnoeSffep6QvL3V/view?usp=drive_link"
+      }
     },
     {
       "no": 22,
@@ -889,7 +1048,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 2319000,
-      "sisa": 8000
+      "sisa": 8000,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Natal 2026 PMK Tiranus",
+        "url": "https://docs.google.com/document/d/13XTRyQJ6JNNZZ5QSRZZBRlQth7fTbcUc/edit?usp=sharing&ouid=106587774054247790417&rtpof=true&sd=true"
+      },
+      "lpj": {
+        "teks": "LPJ Pengajuan Dana Natal 2026 PMK Tiranus",
+        "url": "https://drive.google.com/file/d/1gZC8Nqrb8-XlM4CAqsiM8QLabL5c8l5X/view?usp=drive_link"
+      }
     },
     {
       "no": 23,
@@ -906,7 +1073,12 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": null,
-      "sisa": null
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Porprov Erdia Arbatun Nayla",
+        "url": "https://drive.google.com/file/d/1hP6zfee3XhlHnzcgGPe3UUC9cdcTXUkA/view?usp=drive_link"
+      },
+      "lpj": null
     },
     {
       "no": 24,
@@ -923,7 +1095,15 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": 293000,
-      "sisa": 45000
+      "sisa": 45000,
+      "proposal": {
+        "teks": "Proposal Pinjam Ilmu Batch 5",
+        "url": "https://drive.google.com/file/d/1UdZIxs9toTqTyjAoXuT4dlfe7pJFhiXR/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ Pinjam Ilmu Batch 5",
+        "url": "https://drive.google.com/file/d/1fuFFrMSHWadYtfHM64aOyzl-frAyxUK5/view?usp=drive_link"
+      }
     },
     {
       "no": 25,
@@ -940,7 +1120,12 @@ const DATA = {
       ],
       "tambahan": 0,
       "realisasi": null,
-      "sisa": null
+      "sisa": null,
+      "proposal": {
+        "teks": "Proposal Pengajuan Dana Makrab BEM CABEM",
+        "url": "https://drive.google.com/file/d/11BfLMcZ2OccnlN0UbtOrB2TZzN5WzR62/view?usp=drive_link"
+      },
+      "lpj": null
     },
     {
       "no": 26,
@@ -960,8 +1145,16 @@ const DATA = {
         }
       ],
       "tambahan": 0,
-      "realisasi": null,
-      "sisa": null
+      "realisasi": 1077500,
+      "sisa": 475500,
+      "proposal": {
+        "teks": "Proposal Pinjam Ilmu Batch 6",
+        "url": "https://drive.google.com/file/d/1rhHTGxevCkcdSknCX7aA90wBMX8C3OGT/view?usp=drive_link"
+      },
+      "lpj": {
+        "teks": "LPJ Pinjam Ilmu Batch 6",
+        "url": "https://drive.google.com/file/d/1_R3ZkqRwSTropx_6xKPXhQd1afi4K5XG/view?usp=drive_link"
+      }
     }
   ],
   "danaPakWendy": [
@@ -1815,6 +2008,281 @@ const DATA = {
       "masuk": 8000,
       "keluar": null,
       "saldo": 24958594
+    }
+  ],
+  "iuranPerKelas": [
+    {
+      "kelas": "Manajemen 21",
+      "prodi": "Manajemen",
+      "mahasiswa": 29,
+      "sudahBayar": 1,
+      "total": 400000
+    },
+    {
+      "kelas": "Manajemen Pagi 22",
+      "prodi": "Manajemen",
+      "mahasiswa": 36,
+      "sudahBayar": 31,
+      "total": 10250000
+    },
+    {
+      "kelas": "Manajemen Malam 22",
+      "prodi": "Manajemen",
+      "mahasiswa": 19,
+      "sudahBayar": 19,
+      "total": 4000000
+    },
+    {
+      "kelas": "Manajemen Pagi 23",
+      "prodi": "Manajemen",
+      "mahasiswa": 38,
+      "sudahBayar": 31,
+      "total": 7700000
+    },
+    {
+      "kelas": "Manajemen Malam 23",
+      "prodi": "Manajemen",
+      "mahasiswa": 11,
+      "sudahBayar": 11,
+      "total": 1150000
+    },
+    {
+      "kelas": "Manajemen Pagi 1A1 24",
+      "prodi": "Manajemen",
+      "mahasiswa": 26,
+      "sudahBayar": 25,
+      "total": 5000000
+    },
+    {
+      "kelas": "Manajemen Pagi 1A2 24",
+      "prodi": "Manajemen",
+      "mahasiswa": 22,
+      "sudahBayar": 20,
+      "total": 4450000
+    },
+    {
+      "kelas": "Manajemen Pagi 2A1 25",
+      "prodi": "Manajemen",
+      "mahasiswa": 30,
+      "sudahBayar": 29,
+      "total": 1600000
+    },
+    {
+      "kelas": "Manajemen 2A2 25",
+      "prodi": "Manajemen",
+      "mahasiswa": 31,
+      "sudahBayar": 30,
+      "total": 1600000
+    },
+    {
+      "kelas": "Manajemen Malam 25",
+      "prodi": "Manajemen",
+      "mahasiswa": 2,
+      "sudahBayar": 2,
+      "total": 250000
+    },
+    {
+      "kelas": "Manajemen Pagi 1A1 26",
+      "prodi": "Manajemen",
+      "mahasiswa": 34,
+      "sudahBayar": 1,
+      "total": 400000
+    },
+    {
+      "kelas": "Manajemen Malam 26",
+      "prodi": "Manajemen",
+      "mahasiswa": 18,
+      "sudahBayar": 0,
+      "total": 0
+    },
+    {
+      "kelas": "SISFO 20",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 32,
+      "sudahBayar": 27,
+      "total": 6250000
+    },
+    {
+      "kelas": "SISFO 21",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 8,
+      "sudahBayar": 8,
+      "total": 700000
+    },
+    {
+      "kelas": "SISFO Pagi 22",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 20,
+      "sudahBayar": 20,
+      "total": 6900000
+    },
+    {
+      "kelas": "SISFO Malam 22",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 2,
+      "sudahBayar": 2,
+      "total": 800000
+    },
+    {
+      "kelas": "SISFO Pagi 23",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 22,
+      "sudahBayar": 22,
+      "total": 7200000
+    },
+    {
+      "kelas": "SISFO Pagi 24",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 35,
+      "sudahBayar": 32,
+      "total": 7500000
+    },
+    {
+      "kelas": "SISFO Malam 24",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 31,
+      "sudahBayar": 20,
+      "total": 1800000
+    },
+    {
+      "kelas": "SISFO RPL 2024",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 1,
+      "sudahBayar": 1,
+      "total": 0
+    },
+    {
+      "kelas": "SISFO Pagi 25",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 22,
+      "sudahBayar": 22,
+      "total": 1650000
+    },
+    {
+      "kelas": "SISFO MALAM 25",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 1,
+      "sudahBayar": 1,
+      "total": 50000
+    },
+    {
+      "kelas": "SISFO 26 PAGI",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 28,
+      "sudahBayar": 1,
+      "total": 400000
+    },
+    {
+      "kelas": "SISFO 26 MALAM",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 1,
+      "sudahBayar": 1,
+      "total": 50000
+    },
+    {
+      "kelas": "AGRI Pagi 21",
+      "prodi": "Agribisnis",
+      "mahasiswa": 2,
+      "sudahBayar": 2,
+      "total": 0
+    },
+    {
+      "kelas": "AGRI Pagi 22",
+      "prodi": "Agribisnis",
+      "mahasiswa": 23,
+      "sudahBayar": 21,
+      "total": 6650000
+    },
+    {
+      "kelas": "AGRI Malam 22",
+      "prodi": "Agribisnis",
+      "mahasiswa": 12,
+      "sudahBayar": 12,
+      "total": 4800000
+    },
+    {
+      "kelas": "AGRI Pagi 23",
+      "prodi": "Agribisnis",
+      "mahasiswa": 22,
+      "sudahBayar": 21,
+      "total": 2400000
+    },
+    {
+      "kelas": "AGRI Pagi 24",
+      "prodi": "Agribisnis",
+      "mahasiswa": 26,
+      "sudahBayar": 17,
+      "total": 4000000
+    },
+    {
+      "kelas": "AGRI Pagi 25",
+      "prodi": "Agribisnis",
+      "mahasiswa": 24,
+      "sudahBayar": 23,
+      "total": 1650000
+    },
+    {
+      "kelas": "AGRI MALAM 25",
+      "prodi": "Agribisnis",
+      "mahasiswa": 6,
+      "sudahBayar": 0,
+      "total": 0
+    },
+    {
+      "kelas": "AGRI Pagi 26",
+      "prodi": "Agribisnis",
+      "mahasiswa": 23,
+      "sudahBayar": 0,
+      "total": 0
+    },
+    {
+      "kelas": "AGROTEK 25B",
+      "prodi": "Agroteknologi",
+      "mahasiswa": 4,
+      "sudahBayar": 0,
+      "total": 0
+    },
+    {
+      "kelas": "MANAJEMEN YUDISIUM 2025",
+      "prodi": "Manajemen",
+      "mahasiswa": 37,
+      "sudahBayar": 37,
+      "total": 0
+    },
+    {
+      "kelas": "SISFO YUDISIUM 2025",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 38,
+      "sudahBayar": 38,
+      "total": 1650000
+    },
+    {
+      "kelas": "AGRI YUDISIUM 2025",
+      "prodi": "Agribisnis",
+      "mahasiswa": 35,
+      "sudahBayar": 35,
+      "total": 0
+    },
+    {
+      "kelas": "RPL MANAJ YUDISIUM 2026",
+      "prodi": "Manajemen",
+      "mahasiswa": 5,
+      "sudahBayar": 5,
+      "total": 950000
+    },
+    {
+      "kelas": "RPL SISFO YUDISIUM 2026",
+      "prodi": "Sistem Informasi",
+      "mahasiswa": 7,
+      "sudahBayar": 7,
+      "total": 1050000
+    },
+    {
+      "kelas": "MAHASISWA RPL YUDISUIM 26",
+      "prodi": "RPL",
+      "mahasiswa": 25,
+      "sudahBayar": 25,
+      "total": 0
     }
   ]
 };

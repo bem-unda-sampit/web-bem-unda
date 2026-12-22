@@ -73,7 +73,6 @@
 
     function frame(sekarang) {
       const progres = Math.min((sekarang - mulai) / durasi, 1);
-      // Ease-out cubic biar melambat halus di akhir
       const eased = 1 - Math.pow(1 - progres, 3);
       el.textContent = String(Math.round(eased * target));
       if (progres < 1) {
@@ -173,7 +172,6 @@
       return;
     }
 
-    // Beri jeda berurutan (stagger) untuk item di dalam grid/list
     document.querySelectorAll('.misi-list, .program-grid, .activity-preview-list').forEach(function (parent) {
       parent.querySelectorAll('.reveal').forEach(function (child, idx) {
         child.style.transitionDelay = Math.min(idx * 75, 350) + 'ms';
@@ -400,7 +398,7 @@
       }
 
       if (!hasil.length) {
-        tbodyKeuangan.innerHTML = '<tr><td colspan="10" class="empty-state">Tidak ada pengajuan yang sesuai dengan filter.</td></tr>';
+        tbodyKeuangan.innerHTML = '<tr><td colspan="11" class="empty-state">Tidak ada pengajuan yang sesuai dengan filter.</td></tr>';
         return;
       }
 
@@ -410,6 +408,17 @@
               return '<li class="sumber-item"><strong>' + escapeHtml(s.nama) + ':</strong> ' + formatRupiah(s.jumlah) + '</li>';
             }).join('') + '</ul>'
           : '<span class="badge-belum">Belum dilaporkan</span>';
+
+        function buatTombolDoc(dok, label, kelas) {
+          if (!dok || !dok.teks) return '';
+          if (dok.url && dok.url.startsWith('http')) {
+            return '<a href="' + escapeHtml(dok.url) + '" target="_blank" rel="noopener noreferrer" class="doc-btn ' + kelas + '" title="' + escapeHtml(dok.teks) + '">' + label + ' ↗</a>';
+          }
+          return '<span class="doc-btn doc-btn--disabled" title="Link belum ditambahkan: ' + escapeHtml(dok.teks) + '">' + label + '</span>';
+        }
+
+        const docHtml = buatTombolDoc(item.proposal, 'Proposal', 'doc-btn--proposal') +
+                        buatTombolDoc(item.lpj, 'LPJ', 'doc-btn--lpj');
 
         return (
           '<tr>' +
@@ -423,6 +432,7 @@
             '<td data-label="Tambahan" class="num-col">' + formatNilaiKeuangan(item.tambahan) + '</td>' +
             '<td data-label="Realisasi" class="num-col">' + formatNilaiKeuangan(item.realisasi) + '</td>' +
             '<td data-label="Sisa" class="num-col">' + formatNilaiKeuangan(item.sisa) + '</td>' +
+            '<td data-label="Dokumen"><div class="doc-links">' + (docHtml || '<span class="badge-belum">Belum ada</span>') + '</div></td>' +
           '</tr>'
         );
       }).join('');
@@ -433,17 +443,86 @@
     if (selectBulan) selectBulan.addEventListener('change', renderTabelKeuangan);
     renderTabelKeuangan();
 
-    const saldoWendy = ambilSaldoTerakhir(DATA.danaPakWendy);
     const saldoBendahara = ambilSaldoTerakhir(DATA.kasBendahara);
     const saldoRekening = ambilSaldoTerakhir(DATA.kasRekening);
 
-    setText('saldo-pak-wendy', saldoWendy !== null ? formatRupiah(saldoWendy) : 'Belum dilaporkan');
     setText('saldo-kas-bendahara', saldoBendahara !== null ? formatRupiah(saldoBendahara) : 'Belum dilaporkan');
     setText('saldo-kas-rekening', saldoRekening !== null ? formatRupiah(saldoRekening) : 'Belum dilaporkan');
 
-    renderBukuKas('tbody-pak-wendy', DATA.danaPakWendy);
     renderBukuKas('tbody-kas-bendahara', DATA.kasBendahara);
     renderBukuKas('tbody-kas-rekening', DATA.kasRekening);
+
+    // Rekap Iuran BEM per Kelas
+    if (Array.isArray(DATA.iuranPerKelas)) {
+      const tbodyIuran = document.getElementById('tbody-iuran-kelas');
+      const inputCariIuran = document.getElementById('filter-search-iuran');
+      const selectProdi = document.getElementById('filter-prodi');
+      const metaIuran = document.getElementById('iuran-results-meta');
+
+      const totalSemuaIuran = DATA.iuranPerKelas.reduce(function (acc, item) {
+        return acc + (typeof item.total === 'number' ? item.total : 0);
+      }, 0);
+      setText('total-iuran-kelas', formatRupiah(totalSemuaIuran));
+
+      const prodiUnik = [];
+      DATA.iuranPerKelas.forEach(function (item) {
+        if (item.prodi && prodiUnik.indexOf(item.prodi) === -1) {
+          prodiUnik.push(item.prodi);
+        }
+      });
+
+      if (selectProdi) {
+        prodiUnik.forEach(function (p) {
+          const opt = document.createElement('option');
+          opt.value = p;
+          opt.textContent = p;
+          selectProdi.appendChild(opt);
+        });
+      }
+
+      function renderIuranKelas() {
+        if (!tbodyIuran) return;
+        const kata = (inputCariIuran ? inputCariIuran.value : '').trim().toLowerCase();
+        const prodiDipilih = selectProdi ? selectProdi.value : '';
+
+        const hasil = DATA.iuranPerKelas.filter(function (item) {
+          if (prodiDipilih && item.prodi !== prodiDipilih) return false;
+          if (kata && item.kelas.toLowerCase().indexOf(kata) === -1 && item.prodi.toLowerCase().indexOf(kata) === -1) {
+            return false;
+          }
+          return true;
+        });
+
+        if (metaIuran) {
+          metaIuran.textContent = 'Menampilkan ' + hasil.length + ' dari ' + DATA.iuranPerKelas.length + ' kelas.';
+        }
+
+        if (!hasil.length) {
+          tbodyIuran.innerHTML = '<tr><td colspan="5" class="empty-state">Tidak ada kelas yang sesuai dengan filter.</td></tr>';
+          return;
+        }
+
+        tbodyIuran.innerHTML = hasil.map(function (item) {
+          const nominalHtml = item.total > 0
+            ? formatRupiah(item.total)
+            : (item.sudahBayar > 0 ? '<span class="badge-cat">Status Lunas (Yudisium/RPL)</span>' : '-');
+
+          return (
+            '<tr>' +
+              '<td data-label="Kelas / Angkatan"><strong>' + escapeHtml(item.kelas) + '</strong></td>' +
+              '<td data-label="Prodi"><span class="badge-cat">' + escapeHtml(item.prodi) + '</span></td>' +
+              '<td data-label="Jumlah Mhs" class="num-col">' + item.mahasiswa + ' mhs</td>' +
+              '<td data-label="Sudah Bayar / Lunas" class="num-col val-in">' + item.sudahBayar + ' mhs</td>' +
+              '<td data-label="Total Nominal Tercatat" class="num-col">' + nominalHtml + '</td>' +
+            '</tr>'
+          );
+        }).join('');
+      }
+
+      if (inputCariIuran) inputCariIuran.addEventListener('input', renderIuranKelas);
+      if (selectProdi) selectProdi.addEventListener('change', renderIuranKelas);
+      renderIuranKelas();
+    }
   }
 
   /* ---------- Halaman 3: Laporan Kegiatan (kegiatan.html) ---------- */
