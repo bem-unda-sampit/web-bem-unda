@@ -219,6 +219,12 @@ h2 {
   flex-shrink: 0;
 }
 
+.brand-logos {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .brand-logo {
   width: 42px;
   height: 42px;
@@ -1308,7 +1314,7 @@ h2 {
   flex-shrink: 0;
 }
 
-/* ---------- Footer ---------- */
+/* ---------- Footer & Logo Pendukung ---------- */
 .site-footer {
   border-top: 1px solid var(--border-dark);
   background: rgba(3, 0, 1, 0.85);
@@ -1349,6 +1355,27 @@ h2 {
   padding-top: 22px;
   font-size: 0.84rem;
   color: var(--text-muted);
+}
+
+.logo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.logo-chip {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-chip--wide {
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
 }
 
 /* ---------- Animasi Ringan ---------- */
@@ -1432,7 +1459,6 @@ h2 {
     align-items: center;
   }
 
-  /* Kembalikan tabel normal pada tablet/desktop */
   .table-wrap {
     overflow-x: auto;
   }
@@ -1573,32 +1599,4 @@ h2 {
     opacity: 1;
     transform: none;
   }
-}
-
-/* ---------- Multi-Logo (BEM UNDA, Kabinet KITA, Diktisaintek) ---------- */
-.brand-logos {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.logo-strip {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin-top: 14px;
-}
-
-.logo-chip {
-  height: 40px;
-  width: auto;
-  object-fit: contain;
-}
-
-.logo-chip--wide {
-  height: 36px;
-  background: #ffffff;
-  padding: 5px 10px;
-  border-radius: 8px;
 }
