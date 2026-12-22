@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cek Iuran BEM UNDA</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:420px;margin:40px auto;padding:0 16px;line-height:1.5;background:#230118;color:#fff;min-height:100vh}
+  a{color:#fff}
+  input,button{width:100%;box-sizing:border-box;padding:12px;margin:6px 0;font-size:16px;border-radius:8px;border:1px solid #bbb}
+  button{background:#fff;color:#470232;font-weight:700;border:0;cursor:pointer}
+  button:disabled{opacity:.6}
+  #hasil{white-space:pre-line;margin-top:16px}
+</style>
+</head>
+<body>
+<a href="index.html">&larr; Beranda</a>
+<h1>Cek Iuran BEM</h1>
+<form id="form">
+  <label for="npm">NPM</label>
+  <input id="npm" inputmode="numeric" required>
+  <label for="pin">PIN (6 angka dari Bendahara)</label>
+  <input id="pin" type="password" inputmode="numeric" maxlength="6" required>
+  <button id="btn">Cek</button>
+</form>
+<div id="hasil" aria-live="polite"></div>
+<script>
+const URL_API = 'TEMPEL_URL_WEB_APP_DI_SINI';
+const rp = n => 'Rp' + n.toLocaleString('id-ID');
+const form = document.getElementById('form');
+const hasil = document.getElementById('hasil');
+const btn = document.getElementById('btn');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  btn.disabled = true;
+  hasil.textContent = 'Memeriksa...';
+  try {
+    const res = await fetch(URL_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ npm: form.npm.value.trim(), pin: form.pin.value.trim() })
+    });
+    const d = await res.json();
+    if (!d.ok) { hasil.textContent = d.pesan; return; }
+    const sisa = Math.max(d.tagihan - d.dibayar, 0);
+    hasil.textContent = [d.nama, 'Kelas: ' + d.kelas, 'Tagihan: ' + rp(d.tagihan),
+      'Sudah dibayar: ' + rp(d.dibayar), sisa ? 'Sisa: ' + rp(sisa) : 'Status: LUNAS'].join('\n');
+  } catch (err) {
+    hasil.textContent = 'Gagal terhubung. Coba lagi.';
+  } finally {
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>

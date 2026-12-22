@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informasi Terbaru BEM UNDA</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:32px 16px;line-height:1.6;background:#230118;color:#fff;min-height:100vh;box-sizing:border-box}
+  a{color:#fff}
+  article{border-top:2px solid #fff;padding:16px 0}
+  article h2{margin:4px 0}
+  article p{white-space:pre-line;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<a href="index.html">&larr; Beranda</a>
+<h1>Informasi Terbaru</h1>
+<div id="daftar" aria-live="polite">Memuat...</div>
+<script>
+const URL_API = 'TEMPEL_URL_WEB_APP_DI_SINI';
+const daftar = document.getElementById('daftar');
+const buat = (tag, teks) => { const el = document.createElement(tag); el.textContent = teks; return el; };
+fetch(URL_API)
+  .then(r => r.json())
+  .then(data => {
+    daftar.textContent = data.length ? '' : 'Belum ada informasi.';
+    data.forEach(d => {
+      const kartu = document.createElement('article');
+      kartu.append(buat('small', d.tanggal), buat('h2', d.judul), buat('p', d.isi));
+      if (d.tautan.startsWith('https://')) {
+        const a = buat('a', 'Selengkapnya');
+        a.href = d.tautan; a.target = '_blank'; a.rel = 'noopener';
+        kartu.append(a);
+      }
+      daftar.append(kartu);
+    });
+  })
+  .catch(() => { daftar.textContent = 'Gagal memuat informasi. Coba muat ulang.'; });
+</script>
+</body>
+</html>
