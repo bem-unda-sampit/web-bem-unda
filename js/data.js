@@ -925,7 +925,7 @@ const DATA = {
       "no": 18,
       "tanggal": "01 November 2026",
       "kategori": "Pendanaan Delegasi",
-      "keterangan": "Kegiatan Rekernas BEM SI XIX 2026",
+      "keterangan": "Kegiatan Rakernas BEM SI XIX 2026",
       "diajukan": 10800000,
       "disetujui": 10800000,
       "sumber": [
@@ -979,7 +979,7 @@ const DATA = {
       "no": 20,
       "tanggal": "02 November 2026",
       "kategori": "Kegiatan Internal BEM",
-      "keterangan": "Program Keja BEM - Podcast Humas bersama BEA Cukai Sampit",
+      "keterangan": "Program Kerja BEM - Podcast Humas bersama Bea Cukai Sampit",
       "diajukan": 100000,
       "disetujui": 100000,
       "sumber": [
@@ -1155,43 +1155,6 @@ const DATA = {
         "teks": "LPJ Pinjam Ilmu Batch 6",
         "url": "https://drive.google.com/file/d/1_R3ZkqRwSTropx_6xKPXhQd1afi4K5XG/view?usp=drive_link"
       }
-    }
-  ],
-  "danaPakWendy": [
-    {
-      "tanggal": "13 Oktober 2026",
-      "keterangan": "Uang Masuk dari Pak Wendy",
-      "masuk": 15000000,
-      "keluar": null,
-      "saldo": 15000000
-    },
-    {
-      "tanggal": "17 Oktober 2026",
-      "keterangan": "UKM Fest 1 Lomba Cerdas Cermat",
-      "masuk": null,
-      "keluar": 2000000,
-      "saldo": 13000000
-    },
-    {
-      "tanggal": "29 Oktober 2026",
-      "keterangan": "Pengembalian Uang UKM Fest LLC",
-      "masuk": 655500,
-      "keluar": null,
-      "saldo": 13655500
-    },
-    {
-      "tanggal": "12 Agustus 2026",
-      "keterangan": "UKM Fest 2 Lomba Master Chef",
-      "masuk": null,
-      "keluar": 2450000,
-      "saldo": 11205500
-    },
-    {
-      "tanggal": "12 Agustus 2026",
-      "keterangan": "Pengembalian Uang UKM Fest LLC",
-      "masuk": null,
-      "keluar": null,
-      "saldo": 11205500
     }
   ],
   "kasBendahara": [
@@ -2278,7 +2241,7 @@ const DATA = {
       "total": 1050000
     },
     {
-      "kelas": "MAHASISWA RPL YUDISUIM 26",
+      "kelas": "MAHASISWA RPL YUDISIUM 26",
       "prodi": "RPL",
       "mahasiswa": 25,
       "sudahBayar": 25,
